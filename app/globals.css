@@ -1,0 +1,38 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+input, textarea {
+  color: #171717;
+}
+
+/* Markdown resume styling */
+.resume-output h1 {
+  @apply text-2xl font-bold mb-2 text-gray-900;
+}
+.resume-output h2 {
+  @apply text-xl font-semibold mt-6 mb-2 text-gray-800 border-b border-gray-200 pb-1;
+}
+.resume-output h3 {
+  @apply text-lg font-semibold mt-4 mb-1 text-gray-800;
+}
+.resume-output p {
+  @apply mb-2 text-gray-700 leading-relaxed;
+}
+.resume-output ul {
+  @apply list-disc pl-5 mb-3 space-y-1;
+}
+.resume-output li {
+  @apply text-gray-700;
+}
+.resume-output strong {
+  @apply font-semibold text-gray-900;
+}
+.resume-output em {
+  @apply italic text-gray-600;
+}
